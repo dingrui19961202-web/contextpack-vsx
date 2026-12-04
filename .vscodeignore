@@ -1,0 +1,6 @@
+.git/**
+tests/**
+dist/**
+gen_icon.py
+*.vsix
+node_modules/**

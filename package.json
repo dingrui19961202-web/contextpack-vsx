@@ -1,0 +1,93 @@
+{
+  "name": "contextpack-ai-context",
+  "displayName": "ContextPack — AI Codebase Context Packer, Secret Redactor & Prompt Builder",
+  "description": "1-click pack folders, files, or Git diffs into clean XML/Markdown prompts for Claude, ChatGPT, Cursor & Gemini with exact token counts, automatic API-key redaction, and Smart Code Skeleton compression.",
+  "version": "1.0.0",
+  "publisher": "tablesnap-studio",
+  "license": "MIT",
+  "icon": "icons/icon128.png",
+  "homepage": "https://tablesnappro.xyz/contextpack.html",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dingrui19961202-web/contextpack-vsx"
+  },
+  "bugs": {
+    "url": "https://github.com/dingrui19961202-web/contextpack-vsx/issues"
+  },
+  "keywords": [
+    "context",
+    "repomix",
+    "prompt",
+    "claude",
+    "chatgpt",
+    "cursor",
+    "windsurf",
+    "llm",
+    "tokens",
+    "ai"
+  ],
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "contextpack.packSelectionToClipboard",
+        "title": "ContextPack: Pack Selected Folder / Files to AI Prompt (Clipboard)"
+      },
+      {
+        "command": "contextpack.packActiveFile",
+        "title": "ContextPack: Pack Active File (Secret-Redacted XML)"
+      },
+      {
+        "command": "contextpack.packSkeletonMode",
+        "title": "ContextPack: Pack Folder in Smart Skeleton Mode — 70% Fewer Tokens (Pro)"
+      },
+      {
+        "command": "contextpack.packGitDiff",
+        "title": "ContextPack: Pack Git Diff + Changed Files for AI PR Review (Pro)"
+      },
+      {
+        "command": "contextpack.exportBundleFile",
+        "title": "ContextPack: Export Full Repo Bundle to XML / Markdown File (Pro)"
+      },
+      {
+        "command": "contextpack.activateLicense",
+        "title": "ContextPack: Activate Pro License Key"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "contextpack.packSelectionToClipboard",
+          "group": "navigation@96"
+        },
+        {
+          "command": "contextpack.packSkeletonMode",
+          "group": "navigation@97"
+        },
+        {
+          "command": "contextpack.exportBundleFile",
+          "group": "navigation@98"
+        }
+      ],
+      "editor/context": [
+        {
+          "command": "contextpack.packActiveFile",
+          "group": "9_cutcopypaste@95"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node tests/test_contextpack.js"
+  }
+}
