@@ -3,7 +3,7 @@
 const os = require("os");
 
 const LICENSE_API_BASE = "https://tablesnap-license.tablesnap-studio.workers.dev";
-const CHECKOUT_URL = "https://www.creem.io/payment/prod_6e65iaefnTEux23nBBGNTg";
+const CHECKOUT_URL = "https://tablesnap-license.tablesnap-studio.workers.dev/buy?src=contextpack";
 const STORAGE_KEY = "contextpack.pro.license";
 
 function isPro(context) {
