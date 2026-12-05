@@ -13,10 +13,11 @@ Pack any folder, multi-file selection, or Git diff into a **clean, token-counted
 ## Free vs Pro
 
 - **Free Forever:** Right-click any folder/files or active editor to copy clean XML or Markdown prompts to clipboard with directory tree, `.gitignore` filtering, binary skipping, token count, and automatic secret redaction.
-- **Pro (`TableSnap Studio All-Access Pass` — `~~$29.99~~ **$9.99 Early-Bird Lifetime** (all 9 tools, 5 devices)` one-time):** Smart Code Skeleton compression, Git Diff PR Context Packer, and full-repo `contextpack-bundle.xml` file exports.
+- **Pro (TableSnap Studio All-Access Pass — ~~$29.99~~ **$9.99 Early-Bird Lifetime**, all 9 tools, 5 devices):** Smart Code Skeleton compression, Git Diff PR Context Packer, and full-repo `contextpack-bundle.xml` file exports. [Unlock All 9 Tools ($9.99 Lifetime)](https://tablesnap-license.tablesnap-studio.workers.dev/buy?src=contextpack_readme)
 
 ## Links
 
+- Get All-Access Pro ($9.99 Early-Bird Lifetime): https://tablesnap-license.tablesnap-studio.workers.dev/buy?src=contextpack_readme
 - Homepage: https://tablesnappro.xyz/contextpack.html
 - Full TableSnap Studio Suite: https://tablesnappro.xyz/
 - Source & Issues: https://github.com/dingrui19961202-web/contextpack-vsx
